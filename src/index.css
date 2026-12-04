@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --vs-bg: #f7fbf8;
+  --vs-surface: #ffffff;
+  --vs-surface-alt: #f0f7f4;
+  --vs-border: #e8eeea;
+  --vs-text: #14202d;
+  --vs-text-muted: #7b858d;
+  --vs-primary: #026c54;
+  --vs-primary-dark: #014838;
+  --vs-mint: #cfefe3;
+  --vs-wellness-bg: #2e1065;
+  --vs-wellness-soft: #ece0fd;
+  --vs-wellness-accent: #4c1d95;
+}
+
+.dark {
+  --vs-bg: #0f0f0f;
+  --vs-surface: #1e1e1e;
+  --vs-surface-alt: #2a2a2a;
+  --vs-border: #333333;
+  --vs-text: #f1f1f1;
+  --vs-text-muted: #aaaaaa;
+  --vs-primary: #10a37f;
+  --vs-primary-dark: #0d8a6b;
+  --vs-mint: #142923;
+  --vs-wellness-bg: #1e1b2e;
+  --vs-wellness-soft: #2a2640;
+  --vs-wellness-accent: #c084fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--vs-bg);
+  color: var(--vs-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.leaflet-container {
+  background: #0d131a;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}
